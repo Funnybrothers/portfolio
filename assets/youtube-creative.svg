@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+  <title id="title">YouTube thumbnail and banner preview</title>
+  <desc id="desc">A YouTube thumbnail and channel banner design with bold text blocks.</desc>
+  <rect width="900" height="560" fill="#ece9df"/>
+  <rect x="54" y="58" width="792" height="168" rx="10" fill="#151515"/>
+  <rect x="86" y="88" width="192" height="108" rx="8" fill="#d94835"/>
+  <circle cx="182" cy="142" r="34" fill="#f2ba3d"/>
+  <rect x="320" y="104" width="248" height="24" rx="8" fill="#ffffff"/>
+  <rect x="320" y="150" width="174" height="18" rx="8" fill="#ffffff" opacity="0.52"/>
+  <rect x="604" y="98" width="164" height="82" rx="8" fill="#147762"/>
+  <rect x="126" y="292" width="288" height="162" rx="10" fill="#284f7c"/>
+  <rect x="154" y="318" width="142" height="30" rx="8" fill="#ffffff"/>
+  <rect x="154" y="366" width="202" height="22" rx="8" fill="#f2ba3d"/>
+  <path d="M318 454 L414 332 L414 454 Z" fill="#d94835"/>
+  <rect x="486" y="292" width="288" height="162" rx="10" fill="#151515"/>
+  <rect x="518" y="322" width="170" height="26" rx="8" fill="#ffffff"/>
+  <rect x="518" y="368" width="106" height="20" rx="8" fill="#d94835"/>
+  <circle cx="702" cy="372" r="44" fill="#147762"/>
+  <path d="M688 346 L728 372 L688 398 Z" fill="#ffffff"/>
+</svg>

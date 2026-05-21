@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+  <title id="title">Poster and logo design preview</title>
+  <desc id="desc">A poster layout beside a clean circular logo mark and color swatches.</desc>
+  <rect width="900" height="560" fill="#f7f5ed"/>
+  <rect x="86" y="58" width="300" height="414" rx="10" fill="#151515"/>
+  <rect x="112" y="88" width="248" height="160" rx="8" fill="#d94835"/>
+  <circle cx="236" cy="154" r="48" fill="#f2ba3d"/>
+  <rect x="112" y="282" width="190" height="22" rx="8" fill="#ffffff"/>
+  <rect x="112" y="324" width="230" height="14" rx="7" fill="#ffffff" opacity="0.52"/>
+  <rect x="112" y="354" width="180" height="14" rx="7" fill="#ffffff" opacity="0.34"/>
+  <rect x="112" y="410" width="118" height="28" rx="8" fill="#147762"/>
+  <rect x="510" y="82" width="270" height="270" rx="10" fill="#ffffff"/>
+  <circle cx="645" cy="217" r="94" fill="#284f7c"/>
+  <path d="M604 255 L644 138 L688 255 Z" fill="#f2ba3d"/>
+  <circle cx="646" cy="226" r="24" fill="#d94835"/>
+  <rect x="510" y="394" width="68" height="68" rx="8" fill="#151515"/>
+  <rect x="600" y="394" width="68" height="68" rx="8" fill="#d94835"/>
+  <rect x="690" y="394" width="68" height="68" rx="8" fill="#147762"/>
+</svg>

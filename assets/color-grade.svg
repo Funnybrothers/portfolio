@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+  <title id="title">Color graded wedding edit</title>
+  <desc id="desc">A split cinematic frame showing warm and cool grading with a video timeline.</desc>
+  <rect width="900" height="560" fill="#181818"/>
+  <rect x="44" y="42" width="812" height="372" rx="8" fill="#0b0c0d"/>
+  <clipPath id="frame"><rect x="64" y="62" width="772" height="332" rx="6"/></clipPath>
+  <g clip-path="url(#frame)">
+    <rect x="64" y="62" width="386" height="332" fill="#284f7c"/>
+    <rect x="450" y="62" width="386" height="332" fill="#f0b65c"/>
+    <circle cx="268" cy="152" r="62" fill="#f2ba3d"/>
+    <path d="M64 394 L230 220 L392 394 Z" fill="#147762"/>
+    <path d="M340 394 L542 186 L746 394 Z" fill="#6d7f6d"/>
+    <rect x="443" y="62" width="14" height="332" fill="#ffffff"/>
+    <circle cx="450" cy="238" r="24" fill="#ffffff"/>
+  </g>
+  <rect x="86" y="448" width="170" height="22" rx="6" fill="#d94835"/>
+  <rect x="274" y="448" width="96" height="22" rx="6" fill="#f2ba3d"/>
+  <rect x="388" y="448" width="230" height="22" rx="6" fill="#147762"/>
+  <rect x="636" y="448" width="108" height="22" rx="6" fill="#284f7c"/>
+  <rect x="86" y="496" width="348" height="12" rx="5" fill="#ffffff" opacity="0.35"/>
+  <rect x="454" y="496" width="218" height="12" rx="5" fill="#ffffff" opacity="0.22"/>
+  <rect x="692" y="496" width="76" height="12" rx="5" fill="#ffffff" opacity="0.35"/>
+</svg>

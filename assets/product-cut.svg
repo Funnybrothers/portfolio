@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+  <title id="title">Product ad edit</title>
+  <desc id="desc">A product advertisement frame with title graphics and a clean timeline.</desc>
+  <rect width="900" height="560" fill="#101214"/>
+  <rect x="64" y="54" width="772" height="342" rx="8" fill="#fbfbf8"/>
+  <rect x="110" y="94" width="285" height="54" rx="8" fill="#151515"/>
+  <rect x="110" y="170" width="182" height="22" rx="8" fill="#d94835"/>
+  <rect x="110" y="210" width="244" height="16" rx="8" fill="#666b70"/>
+  <rect x="110" y="240" width="205" height="16" rx="8" fill="#666b70"/>
+  <g transform="translate(518 100)">
+    <ellipse cx="118" cy="266" rx="150" ry="28" fill="#151515" opacity="0.18"/>
+    <rect x="58" y="44" width="120" height="232" rx="26" fill="#147762"/>
+    <rect x="78" y="66" width="80" height="110" rx="16" fill="#f2ba3d"/>
+    <circle cx="118" cy="220" r="34" fill="#d94835"/>
+    <path d="M20 136 C70 84 160 78 220 136" fill="none" stroke="#284f7c" stroke-width="18" stroke-linecap="round"/>
+  </g>
+  <rect x="74" y="440" width="208" height="20" rx="6" fill="#d94835"/>
+  <rect x="304" y="440" width="92" height="20" rx="6" fill="#f2ba3d"/>
+  <rect x="418" y="440" width="250" height="20" rx="6" fill="#147762"/>
+  <rect x="690" y="440" width="112" height="20" rx="6" fill="#284f7c"/>
+  <rect x="74" y="488" width="316" height="12" rx="5" fill="#ffffff" opacity="0.3"/>
+  <rect x="410" y="488" width="276" height="12" rx="5" fill="#ffffff" opacity="0.18"/>
+  <rect x="706" y="488" width="96" height="12" rx="5" fill="#ffffff" opacity="0.3"/>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+  <title id="title">Short film editing preview</title>
+  <desc id="desc">A cinematic editing layout with film frames, timeline, and audio wave.</desc>
+  <rect width="900" height="560" fill="#111316"/>
+  <rect x="54" y="46" width="792" height="350" rx="8" fill="#070809"/>
+  <rect x="84" y="78" width="470" height="286" rx="6" fill="#202833"/>
+  <circle cx="244" cy="156" r="52" fill="#f2ba3d"/>
+  <path d="M84 364 L238 218 L358 322 L454 232 L554 364 Z" fill="#147762"/>
+  <rect x="588" y="78" width="228" height="82" rx="6" fill="#d94835"/>
+  <rect x="588" y="180" width="228" height="82" rx="6" fill="#284f7c"/>
+  <rect x="588" y="282" width="228" height="82" rx="6" fill="#f2ba3d"/>
+  <g fill="#ffffff" opacity="0.78">
+    <rect x="612" y="112" width="122" height="12" rx="6"/>
+    <rect x="612" y="214" width="152" height="12" rx="6"/>
+    <rect x="612" y="316" width="98" height="12" rx="6"/>
+  </g>
+  <rect x="72" y="438" width="172" height="20" rx="6" fill="#d94835"/>
+  <rect x="266" y="438" width="124" height="20" rx="6" fill="#147762"/>
+  <rect x="412" y="438" width="252" height="20" rx="6" fill="#284f7c"/>
+  <rect x="686" y="438" width="92" height="20" rx="6" fill="#f2ba3d"/>
+  <path d="M88 500 C118 464 144 536 174 500 C204 464 230 536 260 500 C290 464 316 536 346 500 C376 464 402 536 432 500 C462 464 488 536 518 500 C548 464 574 536 604 500 C634 464 660 536 690 500" fill="none" stroke="#ffffff" stroke-width="8" opacity="0.32" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+  <title id="title">Event aftermovie edit</title>
+  <desc id="desc">A multi-camera event edit with speaker, audience, and timeline blocks.</desc>
+  <rect width="900" height="560" fill="#ece9df"/>
+  <rect x="56" y="48" width="788" height="360" rx="8" fill="#151515"/>
+  <rect x="82" y="76" width="470" height="304" rx="6" fill="#284f7c"/>
+  <rect x="580" y="76" width="238" height="136" rx="6" fill="#147762"/>
+  <rect x="580" y="244" width="238" height="136" rx="6" fill="#d94835"/>
+  <circle cx="318" cy="170" r="54" fill="#f2ba3d"/>
+  <path d="M82 380 L236 224 L368 332 L468 226 L552 380 Z" fill="#0f3d54"/>
+  <rect x="632" y="118" width="92" height="22" rx="8" fill="#ffffff" opacity="0.78"/>
+  <rect x="616" y="286" width="118" height="18" rx="8" fill="#ffffff" opacity="0.78"/>
+  <circle cx="664" cy="336" r="28" fill="#f2ba3d"/>
+  <circle cx="724" cy="336" r="28" fill="#284f7c"/>
+  <rect x="78" y="446" width="122" height="20" rx="6" fill="#284f7c"/>
+  <rect x="222" y="446" width="168" height="20" rx="6" fill="#d94835"/>
+  <rect x="412" y="446" width="88" height="20" rx="6" fill="#f2ba3d"/>
+  <rect x="522" y="446" width="230" height="20" rx="6" fill="#147762"/>
+  <rect x="78" y="496" width="270" height="12" rx="5" fill="#151515" opacity="0.28"/>
+  <rect x="370" y="496" width="202" height="12" rx="5" fill="#151515" opacity="0.18"/>
+  <rect x="594" y="496" width="158" height="12" rx="5" fill="#151515" opacity="0.28"/>
+</svg>
